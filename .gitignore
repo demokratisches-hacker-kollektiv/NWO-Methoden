@@ -1,0 +1,67 @@
+# Betriebssystem-Dateien
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor-Dateien
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Log-Dateien
+*.log
+logs/
+
+# Temporäre Dateien
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Persönliche Notizen (sollten nicht geteilt werden)
+persönliche-notizen.md
+private-notes.md
+*.private
+
+# Sensible Daten (NIEMALS commiten)
+*passwort*
+*password*
+*geheim*
+*secret*
+*private-key*
+*sensitive*
+
+# Backup-Dateien
+*.bak
+*.backup
+*.old
+
+# Cache-Dateien
+cache/
+*.cache
+
+# Build-Artefakte
+build/
+dist/
+node_modules/
+
+# Environment-Dateien
+.env
+.env.local
+.env.production
+
+# Screenshots und persönliche Medien (falls vorhanden)
+screenshots/
+private-media/
+personal-photos/
+
+# Dokumentation-Entwürfe
+drafts/
+work-in-progress/
+WIP/
